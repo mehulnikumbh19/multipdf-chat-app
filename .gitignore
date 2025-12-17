@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual envs
+venv/
+multichat/
+
+# Streamlit
+.streamlit/
+
+# Environment files
+.env
+
+# Local data (optional if you don’t want to sync uploads/indexes)
+data/uploads/
+data/indexes/
