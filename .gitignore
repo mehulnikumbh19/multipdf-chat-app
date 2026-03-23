@@ -15,3 +15,4 @@ multichat/
 # Local data (optional if you don’t want to sync uploads/indexes)
 data/uploads/
 data/indexes/
+data/app.db
